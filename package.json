@@ -2,6 +2,7 @@
   "name": "eyeverse",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
   "description": "A living, sound-reactive 3D eye that contains an explorable universe. React Three Fiber, GLSL, GSAP and the Web Audio API.",
   "engines": {
     "node": ">=22.18"
